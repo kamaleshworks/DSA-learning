@@ -21,3 +21,14 @@ print(num)
 print(len(num)) #returns the no of elts in the list
 
 print(30 in num) #checks whether the particular elt is present in the list
+
+'''Expected Output 
+[23, 45, 67, 89, 11]
+23
+[45, 67, 89]
+[23, 45, 67, 89, 11, 77]
+[23, 45, 67, 89, 77]
+[32, 23, 45, 67, 89, 77]
+[32, 23, 45, 67, 89]
+5
+False '''
