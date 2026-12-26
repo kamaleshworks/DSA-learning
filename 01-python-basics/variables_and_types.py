@@ -13,3 +13,13 @@ print(name.upper()) #returns the string in uppercase
 print(name.lower()) #returns the string in lowercase
 
 print(len(name)) #returns the no of characters
+
+''' Expected Output 
+43.9
+10.0
+<class 'int'>
+<class 'float'>
+KAMALESH
+kamalesh
+8 
+'''
